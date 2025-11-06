@@ -1,11 +1,295 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>home page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
 </head>
+
 <body>
-    
+    <!-- nav start  -->
+    <div class="d-flex flex-column min-vh-100">
+        <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top shadow">
+            <div class="container">
+                <a href="" class="navbar-brand fw-bold text-white">PNCOURSE</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarnav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="navbar-collapse collapse">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a href="/index.html" class="nav-link text-white">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="/course.html" class="nav-link text-white">Courses</a>
+                        </li>
+                    </ul>
+                    <div class="d-flex">
+                        <a href="/login.html" class="btn btn-outline-light me-2">Login</a>
+                        <a href="/registration.html" class="btn btn-light text-primary fw-bold">Register</a>
+                    </div>
+
+                </div>
+            </div>
+
+        </nav>
+        <!-- nav bar end  -->
+
+        <div class="flex-grow-1">
+            <div>
+                <section class="position-relative d-flex align-items-center justify-content-center text-center"
+                    style="height: 80vh; overflow:hidden;">
+
+                    <div class="container position-relative text-black" style="z-index: 2;">
+                        <h1 class="display-3 fw-bold text-shadow">welcome to PNCOURSE</h1>
+                        <p class="lead fs-4">Join industry-ready tech courses and supercharge your career today!</p>
+                        <a href="/course.html" class="btn btn-light btn-lg rounded-pill mt-4 px-4 py-2 shadow">Explore
+                            Courses</a>
+
+                    </div>
+
+
+                </section>
+
+                <section class="py-5 bg-light">
+                    <div class="container">
+                        <h2 class="text-center fw-bold mb-5">🔥 Popular Courses</h2>
+                        <div class="row g-4">
+                            <div class="col-md-6 col-lg-4">
+                                <div class="card h-100 border-0 shadow-sm rounded-4 transition"
+                                    style="transition: 0.3s;">
+                                    <img src="https://res.cloudinary.com/dlgrvoo5l/image/upload/v1753215125/courses/pesmiaqp3c3a0pyoeja6.jpg"
+                                        alt="" style="height: 220px; object-fit: contain; background-color: rgb(249
+                                , 249, 249); padding: 10px">
+                                    <div class="card-body d-flex flex-column text-center">
+                                        <h5 class="card-title fw-semibold text-dark">Complete Phython Programming</h5>
+                                        <p class="text-muted small mb-2">Master Python from basics to advanced. Learn
+                                            syntax, functions, OOP, f...</p>
+                                        <p class="fw-bold text-primary mb-3">₹
+                                            7000
+                                        </p>
+                                        <a href="/coursedetail.html"
+                                            class="btn btn-outline-primary rounded-pill mt-auto w-100">View details</a>
+
+
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-lg-4">
+                                <div class="card h-100 border-0 shadow-sm rounded-4 transition"
+                                    style="transition: 0.3s;">
+                                    <img alt="Full Stack Web Development" class="card-img-top rounded-top"
+                                        src="https://res.cloudinary.com/dlgrvoo5l/image/upload/v1753215220/courses/yj1i8qpmvqtezl6426ar.png"
+                                        style="height: 220px; object-fit: contain; background-color: rgb(249, 249, 249); padding: 10px;">
+                                    <div class="card-body d-flex flex-column text-center">
+                                        <h5 class="card-title fw-semibold text-dark">Full Stack Web Development</h5>
+                                        <p class="text-muted small mb-2">Learn MERN stack from scratch - MongoDB,
+                                            Express,
+                                            React, Node.js</p>
+                                        <p class="fw-bold text-primary mb-3">₹6000</p><a
+                                            class="btn btn-outline-primary rounded-pill mt-auto w-100"
+                                            href="/course/687ff0f45eff8738711707a5" data-discover="true">View
+                                            Details</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-lg-4">
+                                <div class="card h-100 border-0 shadow-sm rounded-4 transition"
+                                    style="transition: 0.3s;">
+                                    <img alt="Learn MERN stack from scratch - MongoDB, Express, React, Node.js"
+                                        class="card-img-top rounded-top"
+                                        src="https://res.cloudinary.com/dlgrvoo5l/image/upload/v1753215296/courses/bazqkadphlh6kh6i4zn3.jpg"
+                                        style="height: 220px; object-fit: contain; background-color: rgb(249, 249, 249); padding: 10px;">
+                                    <div class="card-body d-flex flex-column text-center">
+                                        <h5 class="card-title fw-semibold text-dark">Learn MERN stack from scratch -
+                                            MongoDB, Express, React, Node.js</h5>
+                                        <p class="text-muted small mb-2">Learn HTML, CSS, Bootstrap, and responsive
+                                            design
+                                            principles to build ...</p>
+                                        <p class="fw-bold text-primary mb-3">₹2500</p><a
+                                            class="btn btn-outline-primary rounded-pill mt-auto w-100"
+                                            href="/course/687ff1405eff8738711707a8" data-discover="true">View
+                                            Details</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-lg-4">
+                                <div class="card h-100 border-0 shadow-sm rounded-4 transition"
+                                    style="transition: 0.3s;">
+                                    <img alt="Mastering PHP with Laravel Framework" class="card-img-top rounded-top"
+                                        src="https://res.cloudinary.com/dlgrvoo5l/image/upload/v1753215448/courses/efkaza400z4nxz5qxikm.jpg"
+                                        style="height: 220px; object-fit: contain; background-color: rgb(249, 249, 249); padding: 10px;">
+                                    <div class="card-body d-flex flex-column text-center">
+                                        <h5 class="card-title fw-semibold text-dark">Mastering PHP with Laravel
+                                            Framework
+                                        </h5>
+                                        <p class="text-muted small mb-2">A complete hands-on course to learn PHP and
+                                            build
+                                            modern web applicati...</p>
+                                        <p class="fw-bold text-primary mb-3">₹5000</p><a
+                                            class="btn btn-outline-primary rounded-pill mt-auto w-100"
+                                            href="/course/687ff1d85eff8738711707ae" data-discover="true">View
+                                            Details</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-lg-4">
+                                <div class="card h-100 border-0 shadow-sm rounded-4 transition"
+                                    style="transition: 0.3s;">
+                                    <img alt="Data Analytics Masterclass: From Basics to Insights"
+                                        class="card-img-top rounded-top"
+                                        src="https://res.cloudinary.com/dlgrvoo5l/image/upload/v1753215536/courses/yjcadigqrtep2v1crj1j.jpg"
+                                        style="height: 220px; object-fit: contain; background-color: rgb(249, 249, 249); padding: 10px;">
+                                    <div class="card-body d-flex flex-column text-center">
+                                        <h5 class="card-title fw-semibold text-dark">Data Analytics Masterclass: From
+                                            Basics
+                                            to Insights</h5>
+                                        <p class="text-muted small mb-2">Learn how to gather, clean, analyze, and
+                                            visualize
+                                            data using tools li...</p>
+                                        <p class="fw-bold text-primary mb-3">₹12000</p><a
+                                            class="btn btn-outline-primary rounded-pill mt-auto w-100"
+                                            href="/course/687ff2315eff8738711707b1" data-discover="true">View
+                                            Details</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-lg-4">
+                                <div class="card h-100 border-0 shadow-sm rounded-4 transition"
+                                    style="transition: 0.3s;">
+                                    <img alt="Machine Learning in Python: From Zero to Hero"
+                                        class="card-img-top rounded-top"
+                                        src="https://res.cloudinary.com/dlgrvoo5l/image/upload/v1753215618/courses/wos2j8r1gn57kczzh8uy.jpg"
+                                        style="height: 220px; object-fit: contain; background-color: rgb(249, 249, 249); padding: 10px;">
+                                    <div class="card-body d-flex flex-column text-center">
+                                        <h5 class="card-title fw-semibold text-dark">Machine Learning in Python: From
+                                            Zero
+                                            to Hero</h5>
+                                        <p class="text-muted small mb-2">Master the fundamentals of Machine Learning
+                                            using
+                                            Python libraries lik...</p>
+                                        <p class="fw-bold text-primary mb-3">₹11000</p><a
+                                            class="btn btn-outline-primary rounded-pill mt-auto w-100"
+                                            href="/course/687ff2825eff8738711707b4" data-discover="true">View
+                                            Details</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-lg-4">
+                                <div class="card h-100 border-0 shadow-sm rounded-4 transition"
+                                    style="transition: 0.3s;">
+                                    <img alt="wes " class="card-img-top rounded-top"
+                                        src="https://res.cloudinary.com/dlgrvoo5l/image/upload/v1753362332/courses/jtn56kugbm94ciyi1vzh.jpg"
+                                        style="height: 220px; object-fit: contain; background-color: rgb(249, 249, 249); padding: 10px;">
+                                    <div class="card-body d-flex flex-column text-center">
+                                        <h5 class="card-title fw-semibold text-dark">wes </h5>
+                                        <p class="text-muted small mb-2">ejhjdf</p>
+                                        <p class="fw-bold text-primary mb-3">₹3000</p><a
+                                            class="btn btn-outline-primary rounded-pill mt-auto w-100"
+                                            href="/course/68822f9cd421fd60f5dfab34" data-discover="true">View
+                                            Details</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </section>
+
+                <section class="py-5">
+                    <div class="container">
+                        <h2 class="text-center fw-bold mb-5">Why choose PNCOURSE</h2>
+                        <div class="row text-center g-4">
+                            <div class="col-md-4">
+                                <div class="p-4 border rounded-4 shadow-sm h-100 bg-white">
+                                    <i class="bi bi-person-check-fill fs-1 text-primary mb-3"></i>
+                                    <h5>Expert Trainers</h5>
+                                    <p class="text-muted">Learn from proffessionals with real industry exposure</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="p-4 border rounded-4 shadow-sm h-100 bg-white">
+                                    <i class="bi bi-briefcase-fill fs-1 text-success mb-3"></i>
+                                    <h5 class="">Carrer support</h5>
+                                    <p class="text-muted">get placement help, resume reviews & interview prep.</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="p-4 border rounded-4 shadow-sm h-100 bg-white">
+                                    <i class="bi bi-laptop fs-1 text-warning mb-3"></i>
+                                    <h5>Project based learning</h5>
+                                    <p class="text-muted">Build real projects to stregthen hands-on skills.</p>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </section>
+
+
+            </div>
+        </div>
+
+        <!-- footer start  -->
+        <footer class="bg-primary text-white pt-5 pb-4 mt-auto">
+            <div class="container">
+                <div class="row text-center text-md-start">
+                    <div class="col-md-4 mb-4">
+                        <img src="https://pninfosys.com/assets/colorlogo-BagIKm6w.png" alt="PNCOURSE logo"
+                            style="height: 60px; background-color: white; padding: 5px; border-radius: 5px;">
+                        <p class="mt-3 fw-semibold">PNCOURSE - LEARN | practice | Grow</p>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <h5 class="fw-bold mb-3">Quick Links</h5>
+                        <ul class="list-unstyled">
+                            <li>
+                                <a class="text-white text-decoration-none" href="/index.html">Home</a>
+                            </li>
+                            <li>
+                                <a href="/course.html" class="text-white text-decoration-none">Courses</a>
+                            </li>
+                            <li>
+                                <a href="/login.html" class="text-white text-decoration-none">Login</a>
+                            </li>
+                            <li>
+                                <a href="" class="text-white text-decoration-none">my bokkings</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <h5 class="fw-bold mb-3">Contact-us</h5>
+                        <p class="mb-1">
+                            <i class="bi bi-envelope-fill me-2"></i> info@pncourse.com
+                        </p>
+                        <p>
+                            <i class="bi bi-telephone-fill me-2"></i> +91 7000846823
+                        </p>
+                    </div>
+                </div>
+                <hr class="border-light">
+                <p class="text-center mb-0 fw-semibold">© 2025 PNCOURSE. All Rights Reserved.</p>
+            </div>
+
+        </footer>
+        <!-- footer end  -->
+
+
+    </div>
+
+
+
+
+
+
+
+
 </body>
+
 </html>
